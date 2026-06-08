@@ -1143,6 +1143,10 @@ h1, h2, h3, h4, h5, h6 {
     padding: 16px 0;
   }
 
+  #hero {
+    padding: 90px 0 70px;
+  }
+
   #menu-toggle {
     display: flex;
   }
@@ -1253,6 +1257,10 @@ h1, h2, h3, h4, h5, h6 {
    Responsive - 480px
    ========================================== */
 @media (max-width: 480px) {
+  #hero {
+    padding: 76px 0 60px;
+  }
+
   .container {
     padding: 0 16px;
   }
